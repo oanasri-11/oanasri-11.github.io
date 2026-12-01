@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">التعلم الاتحادي لحماية خصوصية البيانات</title>
+  <desc id="desc">تدريب النموذج محليًا في كل موقع، وإرسال تحديثات النموذج إلى منسق مركزي لتجميعها ثم إعادة النموذج العام.</desc>
+  <defs>
+    <marker id="blueArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2878d0"/></marker>
+    <marker id="purpleArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#7651b5"/></marker>
+    <style>
+      .bg{fill:#f1f5f4}.card{fill:#fff;stroke:#d6e1e8;stroke-width:2}.main{fill:#eaf3ff;stroke:#3982d2;stroke-width:3}.title{font:700 34px Arial,sans-serif;fill:#183b63}.sub{font:20px Arial,sans-serif;fill:#597187}.head{font:700 22px Arial,sans-serif;fill:#183b63}.body{font:18px Arial,sans-serif;fill:#526a80}.up{fill:none;stroke:#2878d0;stroke-width:4;stroke-dasharray:10 8;marker-end:url(#blueArrow)}.down{fill:none;stroke:#7651b5;stroke-width:4;stroke-dasharray:10 8;marker-end:url(#purpleArrow)}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="700" rx="24"/>
+  <text class="title" x="600" y="58" text-anchor="middle" direction="rtl">التعلّم الاتحادي وتدريب النماذج</text>
+  <text class="sub" x="600" y="92" text-anchor="middle" direction="rtl">تُعالَج البيانات محليًا؛ ولا تُرسل السجلات الخام إلى المنسّق</text>
+  <path class="up" d="M320 410 C350 330 420 300 500 270"/>
+  <path class="up" d="M570 410 L580 270"/>
+  <path class="up" d="M880 410 C850 330 780 300 700 270"/>
+  <path class="down" d="M520 270 C470 320 410 365 360 410"/>
+  <path class="down" d="M620 270 L630 410"/>
+  <path class="down" d="M680 270 C730 320 790 365 840 410"/>
+  <rect class="main" x="450" y="125" width="300" height="145" rx="24"/>
+  <circle cx="600" cy="164" r="22" fill="#d9ecff"/>
+  <text class="head" x="600" y="210" text-anchor="middle" direction="rtl">المنسّق المركزي</text>
+  <text class="body" x="600" y="240" text-anchor="middle" direction="rtl">يجمع تحديثات النماذج</text>
+  <rect class="card" x="80" y="410" width="320" height="170" rx="22"/>
+  <circle cx="240" cy="450" r="22" fill="#d9f2ea"/>
+  <text class="head" x="240" y="495" text-anchor="middle" direction="rtl">الموقع الأول</text>
+  <text class="body" x="240" y="528" text-anchor="middle" direction="rtl">بيانات محلية ← تدريب محلي</text>
+  <rect class="card" x="440" y="410" width="320" height="170" rx="22"/>
+  <circle cx="600" cy="450" r="22" fill="#fff0d9"/>
+  <text class="head" x="600" y="495" text-anchor="middle" direction="rtl">الموقع الثاني</text>
+  <text class="body" x="600" y="528" text-anchor="middle" direction="rtl">بيانات محلية ← تدريب محلي</text>
+  <rect class="card" x="800" y="410" width="320" height="170" rx="22"/>
+  <circle cx="960" cy="450" r="22" fill="#e7e1ff"/>
+  <text class="head" x="960" y="495" text-anchor="middle" direction="rtl">موقع ثالث</text>
+  <text class="body" x="960" y="528" text-anchor="middle" direction="rtl">بيانات محلية ← تدريب محلي</text>
+  <text class="body" x="600" y="615" text-anchor="middle" direction="rtl">الأسهم الزرقاء: تحديثات محلية إلى المنسّق • البنفسجية: النموذج العام إلى المواقع</text>
+  <text class="body" x="600" y="650" text-anchor="middle" direction="rtl">يقلّل التعلّم الاتحادي نقل البيانات الخام، لكنه لا يضمن الخصوصية وحده.</text>
+</svg>

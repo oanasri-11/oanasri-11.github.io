@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">تقنيات معالجة قراءات ضغط الدم</title>
+  <desc id="desc">مسار القراءة من الإدخال والتحقق إلى التحليل والفرز ثم عرض التنبيه للطبيب.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2878d0"/></marker>
+    <style>
+      .bg{fill:#f1f5f4}.card{fill:#fff;stroke:#d6e1e8;stroke-width:2}.title{font:700 34px Arial,sans-serif;fill:#183b63}.sub{font:20px Arial,sans-serif;fill:#597187}.head{font:700 22px Arial,sans-serif;fill:#183b63}.body{font:18px Arial,sans-serif;fill:#526a80}.line{stroke:#2878d0;stroke-width:4;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="700" rx="24"/>
+  <text class="title" x="600" y="58" text-anchor="middle" direction="rtl">كيف تُعالَج قراءات ضغط الدم؟</text>
+  <text class="sub" x="600" y="92" text-anchor="middle" direction="rtl">مسار تقني من تسجيل القراءة إلى متابعة الطبيب</text>
+  <line class="line" x1="940" y1="340" x2="915" y2="340"/>
+  <line class="line" x1="710" y1="340" x2="685" y2="340"/>
+  <line class="line" x1="480" y1="340" x2="455" y2="340"/>
+  <line class="line" x1="250" y1="340" x2="225" y2="340"/>
+  <rect class="card" x="940" y="235" width="205" height="210" rx="22"/>
+  <circle cx="1042" cy="282" r="28" fill="#d9ecff"/>
+  <text class="head" x="1042" y="342" text-anchor="middle" direction="rtl">إدخال القراءة</text>
+  <text class="body" x="1042" y="378" text-anchor="middle" direction="rtl">يدوي أو من جهاز</text>
+  <text class="body" x="1042" y="407" text-anchor="middle" direction="rtl">متصل بالإنترنت</text>
+  <rect class="card" x="710" y="235" width="205" height="210" rx="22"/>
+  <circle cx="812" cy="282" r="28" fill="#d9f2ea"/>
+  <text class="head" x="812" y="342" text-anchor="middle" direction="rtl">التحقق</text>
+  <text class="body" x="812" y="378" text-anchor="middle" direction="rtl">اكتمال البيانات</text>
+  <text class="body" x="812" y="407" text-anchor="middle" direction="rtl">وصلاحية القراءة</text>
+  <rect class="card" x="480" y="235" width="205" height="210" rx="22"/>
+  <circle cx="582" cy="282" r="28" fill="#e7e1ff"/>
+  <text class="head" x="582" y="342" text-anchor="middle" direction="rtl">التحليل</text>
+  <text class="body" x="582" y="378" text-anchor="middle" direction="rtl">الاتجاهات والتقلبات</text>
+  <text class="body" x="582" y="407" text-anchor="middle" direction="rtl">ضمن القراءات المسجلة</text>
+  <rect class="card" x="250" y="235" width="205" height="210" rx="22"/>
+  <circle cx="352" cy="282" r="28" fill="#fff0d9"/>
+  <text class="head" x="352" y="342" text-anchor="middle" direction="rtl">التصنيف والفرز</text>
+  <text class="body" x="352" y="378" text-anchor="middle" direction="rtl">قواعد سريرية معتمدة</text>
+  <text class="body" x="352" y="407" text-anchor="middle" direction="rtl">وأولوية المتابعة</text>
+  <rect class="card" x="20" y="235" width="205" height="210" rx="22"/>
+  <circle cx="122" cy="282" r="28" fill="#ffe1e1"/>
+  <text class="head" x="122" y="342" text-anchor="middle" direction="rtl">المتابعة</text>
+  <text class="body" x="122" y="378" text-anchor="middle" direction="rtl">تنبيه ولوحة للطبيب</text>
+  <text class="body" x="122" y="407" text-anchor="middle" direction="rtl">ثم توثيق الإجراء</text>
+  <text class="body" x="600" y="555" text-anchor="middle" direction="rtl">الأتمتة تنظّم المعلومات وتبرز الحالات؛ ولا تستبدل التقييم الطبي.</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">وكيل الذكاء الاصطناعي لتلخيص التقارير</title>
+  <desc id="desc">الوكيل يصوغ مسودة موجز دوري بالاعتماد على القراءات والملخصات، ثم يراجعها الطبيب ويعتمدها.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2878d0"/></marker>
+    <style>
+      .bg{fill:#f1f5f4}.card{fill:#fff;stroke:#d6e1e8;stroke-width:2}.main{fill:#eeeaff;stroke:#7a58c1;stroke-width:3}.title{font:700 34px Arial,sans-serif;fill:#183b63}.sub{font:20px Arial,sans-serif;fill:#597187}.head{font:700 22px Arial,sans-serif;fill:#183b63}.body{font:18px Arial,sans-serif;fill:#526a80}.line{stroke:#2878d0;stroke-width:4;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="700" rx="24"/>
+  <text class="title" x="600" y="58" text-anchor="middle" direction="rtl">وكيل ذكي لإعداد ملخص المتابعة</text>
+  <text class="sub" x="600" y="92" text-anchor="middle" direction="rtl">مقترح للمراجعة الدورية كل 14 يومًا — الطبيب يعتمد التقرير</text>
+  <line class="line" x1="930" y1="350" x2="910" y2="350"/>
+  <line class="line" x1="690" y1="350" x2="670" y2="350"/>
+  <line class="line" x1="450" y1="350" x2="430" y2="350"/>
+  <line class="line" x1="210" y1="350" x2="200" y2="350"/>
+  <rect class="card" x="930" y="245" width="220" height="210" rx="22"/>
+  <circle cx="1040" cy="295" r="27" fill="#d9ecff"/>
+  <text class="head" x="1040" y="350" text-anchor="middle" direction="rtl">بيانات الفترة</text>
+  <text class="body" x="1040" y="385" text-anchor="middle" direction="rtl">قراءات واتجاهات</text>
+  <text class="body" x="1040" y="415" text-anchor="middle" direction="rtl">ومؤشرات محسوبة</text>
+  <rect class="card" x="690" y="245" width="220" height="210" rx="22"/>
+  <circle cx="800" cy="295" r="27" fill="#d9f2ea"/>
+  <text class="head" x="800" y="350" text-anchor="middle" direction="rtl">بيانات منظّمة</text>
+  <text class="body" x="800" y="385" text-anchor="middle" direction="rtl">يسترجعها الخادم</text>
+  <text class="body" x="800" y="415" text-anchor="middle" direction="rtl">بصلاحية محدودة</text>
+  <rect class="main" x="450" y="245" width="220" height="210" rx="22"/>
+  <circle cx="560" cy="295" r="27" fill="#ded6ff"/>
+  <text class="head" x="560" y="350" text-anchor="middle" direction="rtl">وكيل الذكاء الاصطناعي</text>
+  <text class="body" x="560" y="385" text-anchor="middle" direction="rtl">يصوغ مسودة موجز</text>
+  <text class="body" x="560" y="415" text-anchor="middle" direction="rtl">ويشير إلى التغيرات</text>
+  <rect class="card" x="210" y="245" width="220" height="210" rx="22"/>
+  <circle cx="320" cy="295" r="27" fill="#fff0d9"/>
+  <text class="head" x="320" y="350" text-anchor="middle" direction="rtl">مراجعة الطبيب</text>
+  <text class="body" x="320" y="385" text-anchor="middle" direction="rtl">تحقق وتعديل</text>
+  <text class="body" x="320" y="415" text-anchor="middle" direction="rtl">ثم اعتماد وتوقيع</text>
+  <rect class="card" x="0" y="245" width="200" height="210" rx="22"/>
+  <circle cx="100" cy="295" r="27" fill="#ffe1e1"/>
+  <text class="head" x="100" y="350" text-anchor="middle" direction="rtl">التوثيق</text>
+  <text class="body" x="100" y="385" text-anchor="middle" direction="rtl">حفظ التقرير</text>
+  <text class="body" x="100" y="415" text-anchor="middle" direction="rtl">وسجل المراجعة</text>
+  <text class="body" x="600" y="565" text-anchor="middle" direction="rtl">المسودة مساعدة فقط؛ التشخيص وقرار العلاج للطبيب.</text>
+</svg>

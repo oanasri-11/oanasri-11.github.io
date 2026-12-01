@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">البنية التقنية لمنصة روض</title>
+  <desc id="desc">بوابتا المريض والطبيب تتصلان بخادم FastAPI، الذي يعالج القراءات ويتصل بقاعدة البيانات وسجل التدقيق.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2878d0"/></marker>
+    <style>
+      .bg{fill:#f1f5f4}.card{fill:#fff;stroke:#d6e1e8;stroke-width:2}.main{fill:#eaf3ff;stroke:#3982d2;stroke-width:3}.title{font:700 34px Arial,sans-serif;fill:#183b63}.sub{font:20px Arial,sans-serif;fill:#597187}.label{font:700 24px Arial,sans-serif;fill:#183b63}.small{font:19px Arial,sans-serif;fill:#526a80}.line{fill:none;stroke:#2878d0;stroke-width:4;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="700" rx="24"/>
+  <text class="title" x="600" y="58" text-anchor="middle" direction="rtl">البنية التقنية لمنصة «روض»</text>
+  <text class="sub" x="600" y="91" text-anchor="middle" direction="rtl">واجهات React • خادم FastAPI • تخزين SQLite عبر SQLAlchemy</text>
+  <path class="line" d="M900 245 C820 245 800 295 730 315"/>
+  <path class="line" d="M900 465 C820 465 800 405 730 385"/>
+  <path class="line" d="M470 315 C405 295 390 245 310 245"/>
+  <path class="line" d="M470 385 C405 405 390 465 310 465"/>
+  <rect class="card" x="900" y="165" width="240" height="155" rx="20"/>
+  <circle cx="1020" cy="204" r="20" fill="#d9ecff"/>
+  <text class="label" x="1020" y="252" text-anchor="middle" direction="rtl">بوابة المريض</text>
+  <text class="small" x="1020" y="284" text-anchor="middle">React</text>
+  <rect class="card" x="900" y="385" width="240" height="155" rx="20"/>
+  <circle cx="1020" cy="424" r="20" fill="#e7e1ff"/>
+  <text class="label" x="1020" y="472" text-anchor="middle" direction="rtl">لوحة الطبيب</text>
+  <text class="small" x="1020" y="504" text-anchor="middle">React</text>
+  <rect class="main" x="470" y="260" width="260" height="180" rx="24"/>
+  <text class="label" x="600" y="316" text-anchor="middle">FastAPI</text>
+  <text class="small" x="600" y="352" text-anchor="middle" direction="rtl">مصادقة وصلاحيات</text>
+  <text class="small" x="600" y="383" text-anchor="middle" direction="rtl">معالجة طلبات آمنة عبر HTTPS</text>
+  <rect class="card" x="60" y="165" width="250" height="155" rx="20"/>
+  <circle cx="185" cy="204" r="20" fill="#d9f2ea"/>
+  <text class="label" x="185" y="252" text-anchor="middle" direction="rtl">قاعدة البيانات</text>
+  <text class="small" x="185" y="284" text-anchor="middle">SQLite + SQLAlchemy</text>
+  <rect class="card" x="60" y="385" width="250" height="155" rx="20"/>
+  <circle cx="185" cy="424" r="20" fill="#fff0d9"/>
+  <text class="label" x="185" y="472" text-anchor="middle" direction="rtl">قواعد وتنبيهات</text>
+  <text class="small" x="185" y="504" text-anchor="middle" direction="rtl">فرز الحالات وتوثيق الإجراءات</text>
+  <text class="small" x="600" y="600" text-anchor="middle" direction="rtl">الخادم هو المرجع لمعالجة القراءات؛ والطبيب وحده يتخذ القرار السريري.</text>
+</svg>

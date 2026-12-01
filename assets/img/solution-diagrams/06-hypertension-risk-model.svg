@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">نموذج مقترح لتوقع خطر ارتفاع ضغط الدم</title>
+  <desc id="desc">بيانات تاريخية تُجهز وتستخدم لتدريب نموذج يتنبأ بمستوى الخطر، ويعرض تقديره للطبيب للمراجعة.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2878d0"/></marker>
+    <style>
+      .bg{fill:#f1f5f4}.card{fill:#fff;stroke:#d6e1e8;stroke-width:2}.main{fill:#eaf3ff;stroke:#3982d2;stroke-width:3}.title{font:700 34px Arial,sans-serif;fill:#183b63}.sub{font:20px Arial,sans-serif;fill:#597187}.head{font:700 22px Arial,sans-serif;fill:#183b63}.body{font:18px Arial,sans-serif;fill:#526a80}.line{stroke:#2878d0;stroke-width:4;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="700" rx="24"/>
+  <text class="title" x="600" y="58" text-anchor="middle" direction="rtl">نموذج مقترح لتوقع خطر ارتفاع ضغط الدم</text>
+  <text class="sub" x="600" y="92" text-anchor="middle" direction="rtl">ميزة قيد الدراسة — تقدير للمخاطر وليس تشخيصًا</text>
+  <line class="line" x1="930" y1="350" x2="910" y2="350"/>
+  <line class="line" x1="690" y1="350" x2="670" y2="350"/>
+  <line class="line" x1="450" y1="350" x2="430" y2="350"/>
+  <line class="line" x1="210" y1="350" x2="200" y2="350"/>
+  <rect class="card" x="930" y="245" width="220" height="210" rx="22"/>
+  <circle cx="1040" cy="295" r="27" fill="#d9ecff"/>
+  <text class="head" x="1040" y="350" text-anchor="middle" direction="rtl">بيانات تاريخية</text>
+  <text class="body" x="1040" y="385" text-anchor="middle" direction="rtl">قراءات الضغط</text>
+  <text class="body" x="1040" y="415" text-anchor="middle" direction="rtl">والنبض والأعراض</text>
+  <rect class="card" x="690" y="245" width="220" height="210" rx="22"/>
+  <circle cx="800" cy="295" r="27" fill="#d9f2ea"/>
+  <text class="head" x="800" y="350" text-anchor="middle" direction="rtl">استخراج السمات</text>
+  <text class="body" x="800" y="385" text-anchor="middle" direction="rtl">اتجاهات وتقلبات</text>
+  <text class="body" x="800" y="415" text-anchor="middle" direction="rtl">وتوقيت القياسات</text>
+  <rect class="card" x="450" y="245" width="220" height="210" rx="22"/>
+  <circle cx="560" cy="295" r="27" fill="#e7e1ff"/>
+  <text class="head" x="560" y="350" text-anchor="middle" direction="rtl">تدريب وتقييم</text>
+  <text class="body" x="560" y="385" text-anchor="middle" direction="rtl">تحقق سريري</text>
+  <text class="body" x="560" y="415" text-anchor="middle" direction="rtl">ومعايرة الأداء</text>
+  <rect class="main" x="210" y="245" width="220" height="210" rx="22"/>
+  <circle cx="320" cy="295" r="27" fill="#fff0d9"/>
+  <text class="head" x="320" y="350" text-anchor="middle" direction="rtl">تقدير مستوى الخطر</text>
+  <text class="body" x="320" y="385" text-anchor="middle" direction="rtl">ضمن أفق زمني</text>
+  <text class="body" x="320" y="415" text-anchor="middle" direction="rtl">يُحدّد سريريًا</text>
+  <rect class="card" x="0" y="245" width="200" height="210" rx="22"/>
+  <circle cx="100" cy="295" r="27" fill="#ffe1e1"/>
+  <text class="head" x="100" y="350" text-anchor="middle" direction="rtl">مراجعة الطبيب</text>
+  <text class="body" x="100" y="385" text-anchor="middle" direction="rtl">عرض التقدير</text>
+  <text class="body" x="100" y="415" text-anchor="middle" direction="rtl">دون تشخيص آلي</text>
+  <text class="body" x="600" y="565" text-anchor="middle" direction="rtl">تعتمد صلاحية النموذج على جودة البيانات والتحقق السريري قبل الاستخدام.</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">الأجهزة والاتصال في منصة روض</title>
+  <desc id="desc">جهاز ضغط منزلي وهاتف أو متصفح يرسلان القياسات بأمان إلى الخادم، ويطّلع الطبيب على لوحة المتابعة.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2878d0"/></marker>
+    <style>
+      .bg{fill:#f1f5f4}.card{fill:#fff;stroke:#d6e1e8;stroke-width:2}.main{fill:#eaf3ff;stroke:#3982d2;stroke-width:3}.title{font:700 34px Arial,sans-serif;fill:#183b63}.sub{font:20px Arial,sans-serif;fill:#597187}.head{font:700 22px Arial,sans-serif;fill:#183b63}.body{font:18px Arial,sans-serif;fill:#526a80}.line{fill:none;stroke:#2878d0;stroke-width:4;marker-end:url(#arrow)}.dash{fill:none;stroke:#7a58c1;stroke-width:4;stroke-dasharray:10 9;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="700" rx="24"/>
+  <text class="title" x="600" y="58" text-anchor="middle" direction="rtl">الأجهزة ومسار الاتصال</text>
+  <text class="sub" x="600" y="92" text-anchor="middle" direction="rtl">قراءة منزلية تصل إلى الطبيب عبر اتصال آمن</text>
+  <path class="line" d="M930 270 C850 270 830 305 760 320"/>
+  <path class="line" d="M930 450 C850 450 830 405 760 385"/>
+  <path class="line" d="M520 350 L420 350"/>
+  <path class="line" d="M170 350 L260 350"/>
+  <rect class="card" x="930" y="190" width="220" height="150" rx="22"/>
+  <circle cx="1040" cy="230" r="25" fill="#d9f2ea"/>
+  <text class="head" x="1040" y="282" text-anchor="middle" direction="rtl">جهاز ضغط منزلي</text>
+  <text class="body" x="1040" y="312" text-anchor="middle" direction="rtl">متصل بالإنترنت</text>
+  <rect class="card" x="930" y="390" width="220" height="150" rx="22"/>
+  <circle cx="1040" cy="430" r="25" fill="#d9ecff"/>
+  <text class="head" x="1040" y="482" text-anchor="middle" direction="rtl">إدخال يدوي</text>
+  <text class="body" x="1040" y="512" text-anchor="middle" direction="rtl">هاتف أو حاسوب</text>
+  <rect class="card" x="520" y="275" width="240" height="150" rx="22"/>
+  <circle cx="640" cy="315" r="25" fill="#fff0d9"/>
+  <text class="head" x="640" y="368" text-anchor="middle" direction="rtl">اتصال إنترنت آمن</text>
+  <text class="body" x="640" y="398" text-anchor="middle">HTTPS</text>
+  <rect class="main" x="260" y="275" width="160" height="150" rx="22"/>
+  <text class="head" x="340" y="337" text-anchor="middle" direction="rtl">خادم</text>
+  <text class="body" x="340" y="372" text-anchor="middle">FastAPI</text>
+  <rect class="card" x="20" y="275" width="150" height="150" rx="22"/>
+  <circle cx="95" cy="315" r="23" fill="#e7e1ff"/>
+  <text class="head" x="95" y="368" text-anchor="middle" direction="rtl">الطبيب</text>
+  <text class="body" x="95" y="398" text-anchor="middle" direction="rtl">لوحة المتابعة</text>
+  <text class="body" x="600" y="610" text-anchor="middle" direction="rtl">يتوقف الربط المباشر على دعم جهاز القياس؛ ويمكن إدخال القراءات يدويًا.</text>
+</svg>
